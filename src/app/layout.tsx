@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import CookieConsent from "@/components/CookieConsent";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "DigitalKiss — Games, Websites, Mobile Apps, NFT",
     description: "Професійна IT-розробка, маркетинг та дизайн під ключ.",
-    url: "https://digitalkiss.com.ua",
+    url: "https://digitalkiss.pro",
     siteName: "DigitalKiss",
     locale: "uk_UA",
     type: "website",
@@ -50,6 +51,7 @@ export default function RootLayout({
       </head>
       <body className="bg-zinc-950 text-zinc-100 font-sans min-h-screen selection:bg-cyan-500 selection:text-white antialiased overflow-x-hidden">
         {children}
+        <CookieConsent />
       </body>
     </html>
   );

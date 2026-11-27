@@ -17,10 +17,10 @@ export default function Header() {
   }, []);
 
   const navLinks = [
-    { name: "projects", href: "#projects" },
-    { name: "about", href: "#skills" },
-    { name: "team", href: "#team" },
-    { name: "blog", href: "#blog" },
+    { name: "projects", href: "/#projects" },
+    { name: "about", href: "/about" },
+    { name: "blog", href: "/blog" },
+    { name: "contact", href: "/contact" },
   ];
 
   return (
@@ -32,7 +32,7 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-        <a href="#" className="flex items-center space-x-3 group">
+        <a href="/" className="flex items-center space-x-3 group">
           <div className="relative w-36 h-10 transition-transform duration-300 group-hover:scale-105">
             <Image
               src="/images/Digital_kiss_logo.svg"

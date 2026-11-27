@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUp } from "lucide-react";
 
 export default function Footer() {
@@ -61,14 +62,31 @@ export default function Footer() {
 
           {/* Center Logo & Copyright */}
           <div className="space-y-3 flex flex-col items-center">
-            <a href="#" className="relative w-36 h-10 block transition-transform hover:scale-105">
+            <Link href="/" className="relative w-36 h-10 block transition-transform hover:scale-105">
               <Image
                 src="/images/Digital_kiss_logo.svg"
                 alt="DigitalKiss"
                 fill
                 className="object-contain"
               />
-            </a>
+            </Link>
+            <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-zinc-400">
+              <Link href="/about" className="hover:text-cyan-400 transition-colors">
+                Про нас
+              </Link>
+              <Link href="/blog" className="hover:text-cyan-400 transition-colors">
+                Блог
+              </Link>
+              <Link href="/contact" className="hover:text-cyan-400 transition-colors">
+                Контакти
+              </Link>
+              <Link href="/privacy-policy" className="hover:text-cyan-400 transition-colors">
+                Політика конфіденційності
+              </Link>
+              <Link href="/terms" className="hover:text-cyan-400 transition-colors">
+                Умови використання
+              </Link>
+            </nav>
             <p className="text-zinc-500 text-xs tracking-wider">
               Copying information is prohibited &copy; {new Date().getFullYear()} DigitalKiss
             </p>
