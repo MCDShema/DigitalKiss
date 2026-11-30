@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "Контакти | DigitalKiss",
   description:
     "Зв'яжіться з командою DigitalKiss для консультації щодо розробки сайтів, мобільних додатків, дизайну, анімації та SEO.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {

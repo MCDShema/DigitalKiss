@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Блог про IT, веб-розробку, SEO та дизайн | DigitalKiss",
   description:
     "Корисні статті та експертні матеріали від команди DigitalKiss про створення сайтів, мобільних додатків, 3D-анімацію, UI/UX та SEO-просування.",
+  alternates: {
+    canonical: "/blog",
+  },
 };
 
 export default function BlogIndexPage() {

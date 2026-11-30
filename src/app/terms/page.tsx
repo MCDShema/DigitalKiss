@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Умови використання | DigitalKiss",
   description:
     "Умови використання веб-сайту DigitalKiss, правила інтелектуальної власності та надання IT-послуг.",
+  alternates: {
+    canonical: "/terms",
+  },
 };
 
 export default function TermsPage() {

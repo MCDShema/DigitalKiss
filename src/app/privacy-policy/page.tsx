@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Політика конфіденційності | DigitalKiss",
   description:
     "Політика конфіденційності та використання файлів cookie на сайті DigitalKiss, включаючи умови показу реклами Google AdSense.",
+  alternates: {
+    canonical: "/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

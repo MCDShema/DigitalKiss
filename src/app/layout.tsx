@@ -9,6 +9,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://digitalkiss.pro"),
+  alternates: {
+    canonical: "/",
+  },
   title: "DigitalKiss — Development of Games, Websites, Mobile Apps, NFT & Design",
   description:
     "Професійна розробка веб-сайтів, мобільних додатків, 2D/3D дизайну, анімації, ігор та NFT від компанії DigitalKiss. Базове SEO у подарунок до кожного проекту.",

@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Про нас — Команда та досвід | DigitalKiss",
   description:
     "Дізнайтеся більше про IT-студію DigitalKiss: понад 10 років досвіду у створенні веб-сайтів, мобільних додатків, ігор, 2D/3D дизайну та SEO.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {
