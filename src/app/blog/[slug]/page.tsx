@@ -43,8 +43,30 @@ export default async function BlogPostPage({
     notFound();
   }
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.excerpt,
+    author: {
+      "@type": "Organization",
+      name: "DigitalKiss",
+      url: "https://digitalkiss.pro",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "DigitalKiss",
+      url: "https://digitalkiss.pro",
+    },
+    mainEntityOfPage: `https://digitalkiss.pro/blog/${post.slug}`,
+  };
+
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Header />
       <main className="flex-1 pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-3xl mx-auto w-full">
         <div className="mb-8">

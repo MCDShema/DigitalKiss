@@ -23,7 +23,7 @@ export default function BlogSection() {
           </div>
           <Link
             href="/blog"
-            className="hidden sm:inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-rose-400 hover:text-rose-300 transition-colors"
+            className="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-rose-400 hover:text-rose-300 transition-colors"
           >
             <span>Усі статті</span>
             <ArrowRight size={14} />
